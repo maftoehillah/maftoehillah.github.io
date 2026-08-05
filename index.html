@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maqra' — Pencatat Hafalan Santri</title>
+<style>
+  :root {
+    --bg: #FAFAF8;
+    --text: #1F2320;
+    --text-secondary: #5B6660;
+    --primary: #2F6F4E;
+    --border: #E3E1DA;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  header {
+    margin-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .logo {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    flex-shrink: 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+  }
+  .header-text { min-width: 0; }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 8px;
+    color: var(--primary);
+  }
+  .meta {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+  }
+  h2 {
+    font-size: 1.2rem;
+    margin-top: 36px;
+    margin-bottom: 12px;
+    color: var(--text);
+  }
+  p, li {
+    font-size: 0.97rem;
+  }
+  ul {
+    padding-left: 22px;
+  }
+  li {
+    margin-bottom: 6px;
+  }
+  .box {
+    background: #F0F5F1;
+    border: 1px solid #D3E5DA;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 16px 0;
+  }
+  .box p:last-child { margin-bottom: 0; }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 28px;
+  }
+  .links a {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.92rem;
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+  .links a.primary {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <img class="logo" src="assets/logo.png" alt="Logo Maqra'">
+    <div class="header-text">
+      <h1>Maqra'</h1>
+      <div class="meta">Pencatat Hafalan Santri</div>
+    </div>
+  </header>
+
+  <div class="box">
+    <p>Maqra' adalah aplikasi Android untuk mencatat perkembangan hafalan Al-Qur'an santri di halaqoh/pondok — dipakai langsung oleh ustadz/ustadzah, bukan oleh santri.</p>
+  </div>
+
+  <h2>Apa yang Bisa Dilakukan Maqra'</h2>
+  <ul>
+    <li><strong>Catat setoran hafalan</strong> — Ziyadah (hafalan baru) dan Murojaah (pengulangan), dengan satuan Surah/Ayat atau Juz/Halaman sesuai kebiasaan pondok masing-masing.</li>
+    <li><strong>Kelola halaqoh dan santri</strong> — data santri, kehadiran, dan riwayat ujian kenaikan tersimpan rapi per halaqoh.</li>
+    <li><strong>Rekap kertas siap cetak</strong> — hasilkan laporan PDF per santri atau per halaqoh untuk dibagikan ke wali santri.</li>
+    <li><strong>Bekerja offline</strong> — seluruh data tersimpan di perangkat; cadangan (backup) ke Google Drive milik pengguna sendiri bersifat opsional.</li>
+  </ul>
+
+  <h2>Rujukan Mushaf</h2>
+  <p>Rujukan Surah/Ayat/Halaman/Juz yang dipakai aplikasi mengikuti Mushaf Madinah standar 604 halaman (riwayat Hafs dari 'Asim, hitungan Kufi, 6.236 ayat) — angka baku yang sama dipakai di ekosistem mushaf digital pada umumnya.</p>
+
+  <h2>Tentang Pengembang</h2>
+  <p>Maqra' dikembangkan dan dikelola oleh pengembang independen (perorangan), dibangun berdasarkan kebutuhan pencatatan hafalan di pondok tempat pengembang belajar dahulu.</p>
+
+  <div class="links">
+    <a class="primary" href="maqra-privacy-policy/">Kebijakan Privasi</a>
+    <a href="https://wa.me/6289676323787">Kontak Bantuan</a>
+  </div>
+
+  <footer>
+    &copy; 2026 Maqra' &mdash; Pencatat Hafalan Santri
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kebijakan Privasi — Maqra'</title>
+<style>
+  :root {
+    --bg: #FAFAF8;
+    --text: #1F2320;
+    --text-secondary: #5B6660;
+    --primary: #2F6F4E;
+    --border: #E3E1DA;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  header {
+    margin-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .logo {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    flex-shrink: 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+  }
+  .header-text { min-width: 0; }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 8px;
+    color: var(--primary);
+  }
+  .meta {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+  }
+  h2 {
+    font-size: 1.2rem;
+    margin-top: 36px;
+    margin-bottom: 12px;
+    color: var(--text);
+  }
+  h3 {
+    font-size: 1rem;
+    margin-top: 22px;
+    margin-bottom: 8px;
+  }
+  p, li {
+    font-size: 0.97rem;
+  }
+  ul, ol {
+    padding-left: 22px;
+  }
+  li {
+    margin-bottom: 6px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 20px;
+    font-size: 0.92rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: #F0EFE9;
+  }
+  .box {
+    background: #F0F5F1;
+    border: 1px solid #D3E5DA;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 16px 0;
+  }
+  .box p:last-child { margin-bottom: 0; }
+  code {
+    background: #F0EFE9;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 0.88em;
+  }
+  a { color: var(--primary); }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <img class="logo" src="../assets/logo.png" alt="Logo Maqra'">
+    <div class="header-text">
+      <h1>Kebijakan Privasi Maqra'</h1>
+      <div class="meta">Berlaku mulai: 29 Juli 2026 &middot; Versi 1.0</div>
+    </div>
+  </header>
+
+  <div class="box">
+    <p><strong>Ringkasnya:</strong> Maqra' adalah aplikasi offline. Semua data hafalan santri disimpan di perangkat ustadz/ustadzah sendiri. Tidak ada server milik pengembang Maqra' yang menyimpan atau bisa mengakses data ini. Satu-satunya tempat data bisa keluar dari perangkat adalah jika Anda sendiri mengaktifkan fitur cadangan (backup) ke akun Google Drive Anda sendiri.</p>
+  </div>
+
+  <h2>1. Siapa yang Mengelola Aplikasi Ini</h2>
+  <p>Maqra' dikembangkan dan dikelola oleh pengembang independen (perorangan), bukan oleh sebuah perusahaan atau lembaga. Aplikasi ini dibangun sendirian — mulai dari desain, coding, sampai pengujian — berdasarkan kebutuhan pencatatan hafalan di pondok tempat pengembang belajar dahulu, yang memakai satuan Juz/Halaman. Karena itu, mohon maaf kalau ada metode pencatatan pondok lain yang belum terakomodasi dengan baik, atau ada bagian yang terasa kurang maksimal — namanya juga dikerjakan, di-debug, dan diuji sendiri, jadi wajar kalau belum sesempurna aplikasi buatan tim besar. Kontak resmi untuk pertanyaan seputar privasi dan penggunaan aplikasi tercantum di bagian "Kontak" pada akhir halaman ini, dan juga tersedia langsung di dalam aplikasi (menu Pengaturan &rarr; Tentang Aplikasi).</p>
+
+  <h2>2. Data yang Disimpan Aplikasi</h2>
+  <p>Maqra' dibangun dengan basis data lokal (SQLite) di perangkat Anda. Data berikut disimpan <strong>hanya di perangkat</strong>, kecuali Anda mengaktifkan cadangan ke Google Drive (lihat bagian 3):</p>
+
+  <table>
+    <tr><th>Jenis Data</th><th>Contoh</th></tr>
+    <tr>
+      <td>Profil Anda sendiri (pengguna aplikasi)</td>
+      <td>Nama profil — <em>tidak</em> ikut tercadangkan ke Google Drive. Foto profil (opsional) — <strong>ikut</strong> tercadangkan bersama foto santri kalau fitur cadangan aktif, berbeda dari nama profil (lihat bagian 3)</td>
+    </tr>
+    <tr>
+      <td>Data halaqoh</td>
+      <td>Nama halaqoh, nama pondok (opsional)</td>
+    </tr>
+    <tr>
+      <td>Data pencatat (ustadz/ustadzah/badal)</td>
+      <td>Nama pencatat dan perannya dalam halaqoh</td>
+    </tr>
+    <tr>
+      <td>Data santri</td>
+      <td>Nama, kelas (opsional), foto profil (opsional), nomor WhatsApp wali (opsional), nama wali (opsional)</td>
+    </tr>
+    <tr>
+      <td>Catatan setoran hafalan</td>
+      <td>Ziyadah/murojaah, surah/ayat atau juz/halaman, penilaian, catatan, foto pendamping (opsional; dukungan video sudah disiapkan di struktur data tapi belum tersedia sebagai fitur input)</td>
+    </tr>
+    <tr>
+      <td>Catatan kehadiran</td>
+      <td>Status izin/sakit/alpa dan catatan terkait</td>
+    </tr>
+    <tr>
+      <td>Catatan libur</td>
+      <td>Rentang tanggal dan label libur, per halaqoh atau per santri</td>
+    </tr>
+    <tr>
+      <td>Riwayat ujian kenaikan</td>
+      <td>Cakupan yang diuji, jenis tes, hasil, catatan evaluasi</td>
+    </tr>
+    <tr>
+      <td>Riwayat cadangan</td>
+      <td>Waktu, status, dan jumlah data setiap kali fitur backup dijalankan — selalu tersimpan lokal saja, <em>tidak pernah</em> ikut ke dalam berkas cadangan itu sendiri, berbeda dari baris-baris lain di tabel ini</td>
+    </tr>
+  </table>
+
+  <p>Baris "Profil Anda sendiri" di atas: namanya disimpan terpisah dari basis data utama (memakai penyimpanan preferensi ringan di perangkat, bukan tabel SQLite seperti data lainnya) dan tidak pernah dikirim ke server mana pun. Foto profilnya disimpan sebagai berkas gambar biasa di perangkat, dan — berbeda dari namanya — <strong>ikut</strong> terunggah ke Google Drive milik Anda sendiri kalau fitur cadangan aktif (lihat bagian 3). Selain nama dan foto profil ini, aplikasi tidak meminta data pribadi lain (nomor telepon, alamat, dsb.) milik ustadz/ustadzah, kecuali alamat email akun Google yang Anda pilih sendiri saat menghubungkan fitur cadangan (lihat bagian 3).</p>
+
+  <h3>Foto &amp; media</h3>
+
+  <p>Foto profil santri, foto profil Anda sendiri (ustadz/ustadzah), dan foto pendamping setoran diambil lewat galeri perangkat (memakai fitur pemilih media bawaan sistem operasi), lalu disalin ke folder aplikasi Maqra' di perangkat Anda. (Struktur data khusus foto pendamping setoran sudah menyiapkan kemungkinan pendamping berupa video di masa depan, tapi saat ini fitur input hanya mendukung foto.) <strong>Foto profil santri dan foto profil Anda sendiri</strong> ikut diunggah kalau fitur cadangan Google Drive aktif (lihat bagian 3 untuk detail lengkap). <strong>Foto pendamping setoran</strong> tidak pernah diunggah ke server atau layanan mana pun oleh aplikasi, termasuk ke fitur cadangan Google Drive — berkasnya tetap hanya tersimpan lokal di perangkat, meski lokasi (path) filenya tetap ikut tercatat sebagai bagian dari data teks yang dicadangkan. Lihat penjelasan lengkap di bagian 3.</p>
+
+  <h2>3. Cadangan (Backup) ke Google Drive</h2>
+  <p>Maqra' menyediakan fitur opsional untuk mencadangkan seluruh data ke Google Drive milik Anda sendiri. Fitur ini <strong>tidak aktif secara default</strong> — Anda harus login dengan akun Google dan menyetujuinya secara sadar dari menu Pengaturan.</p>
+  <ul>
+    <li><strong>Izin yang diminta:</strong> aplikasi hanya meminta akses ke <em>App Data Folder</em> Google Drive (cakupan teknis <code>drive.appdata</code>) — sebuah folder tersembunyi khusus milik aplikasi Maqra', bukan folder Drive utama Anda. Artinya, Maqra' tidak bisa melihat, mengubah, atau menghapus file lain apa pun di Google Drive Anda.</li>
+    <li><strong>Soal izin biometrik/sidik jari di sistem Android:</strong> saat instal, Android mungkin menampilkan izin teknis terkait biometrik/sidik jari (<code>USE_BIOMETRIC</code>/<code>USE_FINGERPRINT</code>). Izin ini <strong>bukan fitur yang dipakai Maqra'</strong> — Maqra' tidak pernah meminta atau menyimpan data sidik jari/biometrik Anda. Izin ini otomatis ikut terbawa oleh komponen resmi Google (Credential Manager) yang dipakai untuk proses login akun Google, dan hanya relevan kalau sistem Android/Google Play Services Anda sendiri menggunakan verifikasi biometrik sebagai bagian dari alur keamanan login akun Google bawaan perangkat — bukan sesuatu yang dikendalikan atau diminta langsung oleh Maqra'.</li>
+    <li><strong>Apa yang dicadangkan:</strong> satu berkas cadangan berisi seluruh data teks halaqoh, santri (termasuk nama santri, kelas, <strong>nama wali, dan nomor WhatsApp wali</strong> jika diisi), setoran, kehadiran, libur, dan ujian kenaikan dalam format terstruktur. Berkas cadangan ini disertai satu berkas terpisah berisi <strong>isi foto profil santri dan foto profil Anda sendiri (ustadz/ustadzah)</strong> — keduanya benar-benar diunggah sebagai gambar, bukan cuma tercatat sebagai teks. <strong>Foto pendamping setoran (lampiran per catatan hafalan) tidak ikut diunggah</strong> — isi berkasnya tetap hanya tersimpan di penyimpanan lokal perangkat. Yang perlu diketahui: berkas cadangan teks tetap mencatat <em>lokasi (path)</em> file foto pendamping setoran ini di penyimpanan perangkat Anda sebagai bagian dari data setoran, meski isi berkasnya sendiri tidak ikut terunggah. Path ini merujuk ke penyimpanan internal aplikasi di perangkat asal, sehingga tidak dapat dipakai untuk membuka atau mengambil berkas dari perangkat lain. <strong>Nama</strong> profil Anda sendiri (berbeda dari fotonya) <strong>belum ikut tercadangkan</strong> sama sekali dan perlu dimasukkan ulang secara manual jika Anda memulihkan cadangan di perangkat baru. Singkatnya: kalau perangkat hilang/rusak atau aplikasi dicopot, foto profil santri dan foto profil Anda sendiri BISA dipulihkan lewat fitur cadangan ini (asalkan sempat dicadangkan sebelumnya); yang tidak bisa dipulihkan lewat fitur ini hanyalah foto pendamping setoran dan nama profil Anda sendiri. Karena berkas cadangan ini disimpan di <em>App Data Folder</em> Google Drive milik Anda sendiri (lihat izin di atas) dan tidak diakses oleh pengembang, data wali santri, path file, dan foto yang ikut tercadangkan tetap berada dalam kendali penuh Anda.</li>
+    <li><strong>Siapa yang bisa mengakses:</strong> hanya Anda, lewat akun Google yang Anda hubungkan sendiri. Pengembang Maqra' tidak memiliki akses ke isi Google Drive Anda ataupun ke berkas cadangan tersebut.</li>
+    <li><strong>Kontrol Anda:</strong> Anda dapat memutuskan sambungan akun Google dari menu Pengaturan kapan saja. Anda juga dapat mencabut akses aplikasi ini sepenuhnya lewat halaman keamanan akun Google Anda di <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+  </ul>
+
+  <h2>4. Berbagi Data ke Pihak Lain</h2>
+  <p>Fitur "Bagikan" di dalam aplikasi (misalnya membagikan rekap kertas santri/halaqoh dalam bentuk PDF) menggunakan mekanisme berbagi bawaan sistem operasi (share sheet Android/iOS). Aplikasi hanya menyerahkan berkas PDF ke aplikasi lain yang Anda pilih sendiri saat itu (WhatsApp, email, dan sebagainya) — Maqra' sendiri tidak mengunggah atau menyimpan berkas tersebut di server mana pun.</p>
+  <p>Selain fitur cadangan Google Drive (bagian 3) dan fitur berbagi di atas, Maqra' <strong>tidak mengirimkan data Anda</strong> ke pihak ketiga mana pun, termasuk untuk keperluan iklan atau analitik.</p>
+
+  <h2>5. Keamanan Data</h2>
+  <p>Karena data tersimpan lokal di perangkat, keamanannya bergantung pada keamanan perangkat itu sendiri (kunci layar, enkripsi perangkat bawaan OS, dsb). Untuk data cadangan, komunikasi ke Google Drive dilakukan lewat jalur terenkripsi standar (HTTPS) menggunakan mekanisme otorisasi resmi Google (OAuth), dan token akses tidak disimpan permanen di aplikasi.</p>
+
+  <h2>6. Hak Anda atas Data</h2>
+  <p>Karena seluruh data ada di perangkat Anda, Anda memiliki kendali penuh untuk:</p>
+  <ul>
+    <li>Melihat, mengubah, atau menghapus data santri, setoran, kehadiran, libur, dan ujian kapan saja lewat aplikasi.</li>
+    <li>Menghapus seluruh data dengan mencopot pemasangan (uninstall) aplikasi dari perangkat.</li>
+    <li>Menghapus berkas cadangan di Google Drive dengan memutuskan sambungan akun dari menu Pengaturan, atau langsung dari halaman <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">izin akun Google</a> Anda.</li>
+  </ul>
+
+  <h2>7. Pengguna Anak-Anak</h2>
+  <p>Maqra' ditujukan untuk digunakan oleh ustadz/ustadzah (pengajar dewasa) dalam mencatat perkembangan hafalan santri, bukan untuk digunakan langsung oleh anak-anak. Data santri yang tercatat di aplikasi (nama, kelas, catatan hafalan) diinput oleh pengajar sebagai bagian dari pencatatan akademik/keagamaan di lingkungan pondok/lembaga, bukan dikumpulkan langsung dari anak.</p>
+
+  <h2>8. Perubahan Kebijakan Ini</h2>
+  <p>Kebijakan privasi ini dapat diperbarui dari waktu ke waktu seiring perkembangan aplikasi. Perubahan akan dipublikasikan di halaman ini dengan tanggal pembaruan yang tertera di bagian atas.</p>
+
+  <h2>9. Kontak</h2>
+  <p>Untuk pertanyaan seputar kebijakan privasi ini atau data Anda, silakan hubungi kami lewat WhatsApp:</p>
+  <p><strong>+62 896-7632-3787</strong></p>
+  <p>Karena Maqra' dikerjakan sendirian, masukan dari Anda yang memakainya langsung di lapangan sangat berarti. Kalau ada fitur yang terasa kurang pas dengan kebiasaan pondok Anda, ada bug yang ditemukan, atau sekadar saran perbaikan, jangan ragu untuk menghubungi nomor di atas — akan diusahakan ditindaklanjuti semampunya.</p>
+
+  <footer>
+    &copy; 2026 Maqra' &mdash; Pencatat Hafalan Santri
+  </footer>
+
+</div>
+</body>
+</html>

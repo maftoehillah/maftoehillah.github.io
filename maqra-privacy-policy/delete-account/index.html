@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hapus Akun & Data — Maqra' Pencatat Hafalan Quran</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 20px 60px;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fff;
+  }
+  h1 { font-size: 1.5rem; margin-top: 0.5em; }
+  h2 { font-size: 1.15rem; margin-top: 1.8em; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 8px 10px; border: 1px solid #ddd; vertical-align: top; }
+  th { background: #f5f5f5; }
+  code { background: #f2f2f2; padding: 2px 5px; border-radius: 4px; font-size: 0.9em; }
+  .meta { color: #666; font-size: 0.9rem; }
+  .note { background: #fff8e1; border-left: 4px solid #f5c518; padding: 12px 16px; margin: 16px 0; }
+  a { color: #0b57d0; }
+  ol li, ul li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+
+<h1>Hapus Akun & Data — Maqra' Pencatat Hafalan Quran</h1>
+<p class="meta">Berlaku mulai: 6 Agustus 2026</p>
+
+<p>
+Halaman ini menjelaskan cara meminta penghapusan akun Google yang terhubung ke aplikasi
+<strong>Maqra' — Pencatat Hafalan Quran</strong>, beserta data yang dihapus dan yang tetap tersimpan.
+Untuk kebijakan privasi lengkap, lihat
+<a href="https://maftoehillah.github.io/maqra-privacy-policy/">Kebijakan Privasi Maqra'</a>.
+</p>
+
+<div class="note">
+<strong>Ringkasnya:</strong> Maqra' adalah aplikasi offline-first. Tidak ada server milik
+pengembang yang menyimpan data Anda. "Akun" di Maqra' hanyalah koneksi OAuth ke Google Drive
+Anda sendiri untuk fitur cadangan (backup) opsional — bukan akun terpusat di server Maqra'.
+</div>
+
+<h2>Cara Meminta Penghapusan Akun & Data</h2>
+
+<p><strong>Opsi A — Lewat aplikasi (disarankan):</strong></p>
+<ol>
+  <li>Buka aplikasi Maqra', masuk ke menu <strong>Pengaturan</strong>.</li>
+  <li>Pada bagian <strong>Akun Backup (Google Drive)</strong>, ketuk <strong>Putuskan Sambungan</strong>.
+      Ini akan sign-out dari akun Google yang terhubung.</li>
+  <li>Untuk menghapus juga berkas cadangan yang sudah pernah diunggah, buka
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>,
+      cari akses "Maqra'", lalu cabut aksesnya. Ini akan menghapus izin aplikasi dan berkas
+      di App Data Folder Drive Anda.</li>
+  <li>Untuk menghapus seluruh data yang tersimpan di perangkat (data santri, setoran, kehadiran,
+      dsb.), copot pemasangan (uninstall) aplikasi Maqra' dari perangkat Anda.</li>
+</ol>
+
+<p><strong>Opsi B — Tanpa akses ke aplikasi:</strong></p>
+<ol>
+  <li>Buka <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>
+      dengan akun Google yang pernah Anda gunakan untuk login di Maqra'.</li>
+  <li>Cari dan pilih <strong>Maqra' — Pencatat Hafalan Quran</strong> pada daftar aplikasi yang terhubung.</li>
+  <li>Pilih <strong>Hapus Akses</strong>. Ini mencabut izin Maqra' terhadap Drive App Data Folder
+      Anda dan menghapus data cadangan yang tersimpan di sana.</li>
+  <li>Jika Anda juga ingin menghapus data yang tersimpan lokal di perangkat, hubungi kami
+      (lihat bagian Kontak) untuk instruksi tambahan, atau uninstall aplikasi dari perangkat
+      yang bersangkutan.</li>
+</ol>
+
+<h2>Data yang Dihapus vs. Disimpan</h2>
+
+<table>
+<tr><th>Jenis Data</th><th>Lokasi</th><th>Efek Penghapusan</th></tr>
+<tr>
+  <td>Data santri, setoran, kehadiran, libur, ujian kenaikan</td>
+  <td>Lokal di perangkat (SQLite)</td>
+  <td>Terhapus permanen saat aplikasi di-uninstall dari perangkat tersebut</td>
+</tr>
+<tr>
+  <td>Berkas cadangan (data teks + foto profil santri/ustadz)</td>
+  <td>App Data Folder Google Drive milik pengguna sendiri</td>
+  <td>Terhapus saat akses aplikasi dicabut lewat
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>,
+      atau otomatis ikut hilang jika akun Google Drive terkait dihapus</td>
+</tr>
+<tr>
+  <td>Alamat email akun Google yang terhubung</td>
+  <td>Hanya digunakan sementara saat sesi aplikasi aktif untuk otorisasi OAuth</td>
+  <td>Tidak disimpan permanen oleh aplikasi; hilang begitu koneksi diputuskan</td>
+</tr>
+</table>
+
+<h2>Periode Retensi</h2>
+<p>
+Karena Maqra' tidak memiliki server pusat, tidak ada periode retensi tambahan di sisi
+pengembang. Data lokal hilang seketika saat perangkat di-uninstall; data cadangan di Google
+Drive hilang seketika saat akses dicabut oleh pengguna melalui halaman izin akun Google.
+Pengembang Maqra' tidak menyimpan salinan data pengguna di luar kedua lokasi tersebut.
+</p>
+
+<h2>Kontak</h2>
+<p>
+Untuk pertanyaan lebih lanjut seputar penghapusan data, hubungi kami lewat WhatsApp:
+<strong>+62 896-7632-3787</strong>.
+</p>
+
+<p><a href="https://maftoehillah.github.io/maqra-privacy-policy/">&larr; Kembali ke Kebijakan Privasi</a></p>
+
+</body>
+</html>
